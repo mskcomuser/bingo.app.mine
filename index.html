@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BINGO GAME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="logo">
+        <span class="b">B</span><span class="i">I</span><span class="n">N</span><span class="g">G</span><span class="o">O</span>
+      </div>
+      <div class="header-label">LET'S PLAY BINGO!</div>
+    </header>
+
+    <!-- メイン画面 -->
+    <main class="main">
+
+      <section class="game-area">
+
+        <div class="number-card">
+          <div class="number-label">LUCKY NUMBER</div>
+
+          <div id="currentNumber" class="current-number">
+            --
+          </div>
+
+          <div id="numberMessage" class="number-message">
+            ARE YOU READY?
+          </div>
+        </div>
+
+        <button id="drawButton" class="draw-button">
+          <span class="draw-icon">★</span>
+          DRAW NUMBER
+          <span class="draw-icon">★</span>
+        </button>
+
+        <div class="progress-area">
+          <div class="progress-info">
+            <span>DRAW PROGRESS</span>
+            <span id="progressText">0 / 75</span>
+          </div>
+
+          <div class="progress-track">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="bottom-info">
+          <div class="info-item">
+            <span class="info-label">DRAWN</span>
+            <span id="drawnCount">0</span>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">REMAINING</span>
+            <span id="remainingCount">75</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 抽選履歴 -->
+      <aside class="history-area">
+        <div class="history-header">
+          <div class="history-title">HISTORY</div>
+          <div class="history-subtitle">PAST NUMBERS</div>
+        </div>
+
+        <div id="historyList" class="history-list">
+          <div class="history-empty">NO NUMBERS<br>YET!</div>
+        </div>
+
+        <div class="history-footer">
+          LATEST FIRST
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div>GOOD LUCK EVERYONE!</div>
+      <button id="resetButton" class="reset-button">
+        ↻ RESET
+      </button>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
